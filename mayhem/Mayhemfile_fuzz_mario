@@ -1,0 +1,9 @@
+project: savantenvs/libsm64
+target: fuzz_mario
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_mario/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mario
+    libfuzzer: true
+    timeout: 10

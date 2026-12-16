@@ -1,0 +1,9 @@
+project: savantenvs/libsm64
+target: fuzz_rom_assets
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_rom_assets/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_rom_assets
+    libfuzzer: true
+    timeout: 10
